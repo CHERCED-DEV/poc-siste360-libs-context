@@ -1,0 +1,43 @@
+{
+  "name": "sc-lib-context",
+  "version": "0.0.1",
+  "description": "Shared library for Angular microfrontend ecosystems - raw source",
+  "license": "MIT",
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "exports": {
+    ".": {
+      "types": "./index.ts",
+      "default": "./index.ts"
+    },
+    "./common": {
+      "types": "./common/index.ts",
+      "default": "./common/index.ts"
+    },
+    "./core": {
+      "types": "./core/index.ts",
+      "default": "./core/index.ts"
+    },
+    "./shared": {
+      "types": "./shared/index.ts",
+      "default": "./shared/index.ts"
+    }
+  },
+  "files": [
+    "common/**/*",
+    "core/**/*",
+    "shared/**/*",
+    "index.ts",
+    "public-api.ts",
+    "README.md",
+    "documentation.json"
+  ],
+  "peerDependencies": {
+    "@angular/common": ">=18.0.0",
+    "@angular/core": ">=18.0.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "sideEffects": false
+}

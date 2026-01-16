@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "name": "sc-lib-context",
+  "description": "Shared library for Angular microfrontend ecosystems",
+  "version": "0.0.1",
+  "entryPoints": {
+    ".": {
+      "description": "Main entry point - exports all modules",
+      "path": "./index.ts"
+    },
+    "./common": {
+      "description": "Common types and utilities",
+      "path": "./common/index.ts",
+      "exports": [
+        "AppScope",
+        "AppScopeInfo",
+        "safeJsonParse",
+        "safeJsonStringify"
+      ]
+    },
+    "./core": {
+      "description": "Infrastructure services and DI tokens",
+      "path": "./core/index.ts",
+      "exports": [
+        "MF_CONTEXT_CONFIG",
+        "MfContextConfig",
+        "MfContextService",
+        "MfRuntimeContext"
+      ]
+    },
+    "./shared": {
+      "description": "State stores and UI components",
+      "path": "./shared/index.ts",
+      "exports": [
+        "CounterStore",
+        "CounterDisplayComponent",
+        "CounterIncrementComponent",
+        "CounterDecrementComponent",
+        "CounterResultComponent"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@angular/core": ">=18.0.0",
+    "@angular/common": ">=18.0.0"
+  },
+  "tags": [
+    "angular",
+    "microfrontend",
+    "signals",
+    "standalone",
+    "native-federation"
+  ]
+}
